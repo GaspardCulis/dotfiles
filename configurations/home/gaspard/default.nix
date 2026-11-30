@@ -23,9 +23,9 @@ in {
       user = {
         name = "GaspardCulis";
         email = "gaspard@gasdev.fr";
-        init.defaultBranch = "main";
-        pull.rebase = true;
       };
+      init.defaultBranch = "main";
+      pull.rebase = true;
     };
   };
 
