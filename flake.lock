@@ -1482,16 +1482,15 @@
         "storm-backend": "storm-backend"
       },
       "locked": {
-        "lastModified": 1795467034,
-        "narHash": "sha256-O5I+WBnuftBDN5wOHRg/XVAGL/pNPoP7bjSFO1bNSgs=",
+        "lastModified": 1795763774,
+        "narHash": "sha256-q9yc/Yvn+yiIbmf8uXuhJDABFbkBPdQE7QCsui09hLI=",
         "owner": "STORM-Gear",
         "repo": "nixos-config",
-        "rev": "3adc93069bd020e698e64bc6892af91901d2684b",
+        "rev": "22e0d7b224123c1e0fd61d94776ccbaca0c04b85",
         "type": "github"
       },
       "original": {
         "owner": "STORM-Gear",
-        "ref": "feat/marcus",
         "repo": "nixos-config",
         "type": "github"
       }
