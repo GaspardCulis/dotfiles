@@ -56,7 +56,7 @@
     };
 
     noctalia = {
-      url = "github:noctalia-dev/noctalia";
+      url = "github:noctalia-dev/noctalia/v5.5.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia-greeter = {
