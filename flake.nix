@@ -64,11 +64,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    end-rs = {
-      url = "github:Dr-42/end-rs";
-      inputs.nixpkgs.follows = "nixpkgs"; # On gasdev cachix
-    };
-
     anixrun = {
       url = "github:GaspardCulis/anixrun";
       inputs.nixpkgs.follows = "nixpkgs";

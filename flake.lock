@@ -194,26 +194,6 @@
         "type": "github"
       }
     },
-    "end-rs": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1776822448,
-        "narHash": "sha256-Z30b/4maeRpNrDgLcuvZKt2eijRRT7fOTMJ+rWT66K8=",
-        "owner": "Dr-42",
-        "repo": "end-rs",
-        "rev": "ed2e4857d52bbe1a71d8d362899466d015a42bbb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Dr-42",
-        "repo": "end-rs",
-        "type": "github"
-      }
-    },
     "firefox-gnome-theme": {
       "flake": false,
       "locked": {
@@ -1203,7 +1183,6 @@
         "caddy": "caddy",
         "deploy-rs": "deploy-rs",
         "disko": "disko",
-        "end-rs": "end-rs",
         "flake-parts": "flake-parts",
         "hermes-agent": "hermes-agent",
         "home-manager": "home-manager_2",
