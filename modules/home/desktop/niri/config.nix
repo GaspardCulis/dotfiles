@@ -142,10 +142,6 @@ in {
     DISPLAY = pkgs.lib.mkIf cfg.xwayland.enable ":0";
   };
 
-  gestures = {
-    hot-corners.enable = false;
-  };
-
   input = {
     keyboard.xkb.layout = "fr";
     warp-mouse-to-focus.enable = true;
