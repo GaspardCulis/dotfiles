@@ -30,7 +30,6 @@ in {
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = false;
-  boot.initrd.systemd.enable = true;
   boot.loader.timeout = 2;
   boot.tmp.useTmpfs = true;
 
