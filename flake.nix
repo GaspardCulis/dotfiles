@@ -29,7 +29,7 @@
     };
     aea-tools = {
       url = "github:GavBog/aea-tools";
-      # inputs.nixpkgs.follows = "nixpkgs"; # Broke in december 2026
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     # Server
