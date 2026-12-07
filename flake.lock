@@ -1419,11 +1419,11 @@
         "storm-backend": "storm-backend"
       },
       "locked": {
-        "lastModified": 1795763774,
-        "narHash": "sha256-q9yc/Yvn+yiIbmf8uXuhJDABFbkBPdQE7QCsui09hLI=",
+        "lastModified": 1796602426,
+        "narHash": "sha256-8f4jiEGhgq/u8YuRT2tZC9ja3HDKtRomAxKooY1Sxjo=",
         "owner": "STORM-Gear",
         "repo": "nixos-config",
-        "rev": "22e0d7b224123c1e0fd61d94776ccbaca0c04b85",
+        "rev": "2b28a0ba68a78370c63b16a3c1a46e964a472e06",
         "type": "github"
       },
       "original": {
