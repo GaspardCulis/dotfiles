@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796623288,
-        "narHash": "sha256-7DIsoCSPZft1UTb/ZVQZ/vj0g1IolXIEcVcVRWkNmAA=",
+        "lastModified": 1796624984,
+        "narHash": "sha256-Sv5wrud+Amy+2AerVol9YYu/J82dC0enxSnMcdFDzB0=",
         "owner": "GaspardCulis",
         "repo": "aea-tools",
-        "rev": "922bfbb04993848f11b305baf27670c5381b4c8d",
+        "rev": "97e462fae6c464328f7b44cb9953a9f69e022213",
         "type": "github"
       },
       "original": {
