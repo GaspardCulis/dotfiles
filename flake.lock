@@ -7,15 +7,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1774404850,
-        "narHash": "sha256-ND2TA85kKv2Judw8RdMj8gDWIReibRTF3vtf13YIQAU=",
-        "owner": "GavBog",
+        "lastModified": 1796616060,
+        "narHash": "sha256-5On5sR39Ipsbog2jkAHLVU8TS6zWZOW8DSA0Daw2zvw=",
+        "owner": "GaspardCulis",
         "repo": "aea-tools",
-        "rev": "7875ce8d0ff8bd7ab17bb858748bc535215aae7a",
+        "rev": "8010dafc1db9035671671b7140163049823a5804",
         "type": "github"
       },
       "original": {
-        "owner": "GavBog",
+        "owner": "GaspardCulis",
         "repo": "aea-tools",
         "type": "github"
       }
